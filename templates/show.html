@@ -11,12 +11,14 @@
   
     
 <table class="table  table-striped">
-    <tr> <td>Regno</td> <td>name</td> <td>age</td> </tr>
+    <tr> <td>ID</td><td>Regno</td> <td>name</td> <td>age</td> <td>update</td> <td>delete</td> </tr>
     {% for sdata in  data %}
-    <tr> <td>{{sdata.regno}}</td> <td> {{sdata.name}}</td> <td> {{sdata.age}}</td> </tr>
+    <tr> <td>{{sdata.id}}</td> <td>{{sdata.regno}}</td> <td> {{sdata.name}}</td> <td> {{sdata.age}}</td> <td> <a href="/update/{{sdata.id}}">Update</a></td> <td><a href="/delete">Delete</a></td> </tr>
 
     {% endfor %}
 </table>
+
+<a href="/save">Add New Student</a>
 
 <script src="{%  static  'bootstrap5/js/bootstrap.bundle.min.js'  %}"></script>
 </body>

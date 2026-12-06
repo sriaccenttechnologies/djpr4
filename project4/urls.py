@@ -22,5 +22,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path("__reload__/",include("django_browser_reload.urls")),
 
-    path('show/',views.show),
+    path('show/',views.show,name='show'),
+    path('save/',views.save,name='save'),
+    path('update/<id>',views.update,name='update'),
 ]
