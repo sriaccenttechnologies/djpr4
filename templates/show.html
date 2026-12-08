@@ -13,7 +13,13 @@
 <table class="table  table-striped">
     <tr> <td>ID</td><td>Regno</td> <td>name</td> <td>age</td> <td>update</td> <td>delete</td> </tr>
     {% for sdata in  data %}
-    <tr> <td>{{sdata.id}}</td> <td>{{sdata.regno}}</td> <td> {{sdata.name}}</td> <td> {{sdata.age}}</td> <td> <a href="/update/{{sdata.id}}">Update</a></td> <td><a href="/delete">Delete</a></td> </tr>
+    <tr> <td>{{sdata.id}}</td> 
+        <td>{{sdata.regno}}</td> 
+        <td> {{sdata.name}}</td> 
+        <td> {{sdata.age}}</td> 
+        <td> <a href="/update/{{sdata.id}}">Update</a></td> 
+        <td><a href="/delete/{{sdata.id}}">Delete</a></td> 
+    </tr>
 
     {% endfor %}
 </table>

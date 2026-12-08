@@ -25,4 +25,5 @@ urlpatterns = [
     path('show/',views.show,name='show'),
     path('save/',views.save,name='save'),
     path('update/<id>',views.update,name='update'),
+    path('delete/<id>',views.delete,name='delete'),
 ]
