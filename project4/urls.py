@@ -26,4 +26,6 @@ urlpatterns = [
     path('save/',views.save,name='save'),
     path('update/<id>',views.update,name='update'),
     path('delete/<id>',views.delete,name='delete'),
+    path('child_template/',views.child_template,name='child_template'),
+    path('orm_output/',views.orm_output,name='orm_output.html')
 ]
